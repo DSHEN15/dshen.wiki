@@ -55,7 +55,9 @@ Es necesario colocar el siguiente código exclusivamente donde va el contenido d
 `<section ng-show="route" class="container-fluid">`
 	`<ng-view></ng-view>`
 `</section>`
+
 Quedaría de la siguiente manera:
+
 ![estructura-carpetas](https://cloud.githubusercontent.com/assets/15847327/11645832/cd802d80-9d25-11e5-9a0d-a52cafdd98ae.png)
 
 Ahora es necesario incluir el código para el login el cual debe estar fuera del `<div id="wrapper" ng-show="route" ng-controller="bootstrapController">` que es el siguiente:
