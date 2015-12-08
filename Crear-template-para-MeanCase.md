@@ -129,7 +129,7 @@ Es necesario para mostrar cómo funciona la parte de acceso a menus que en este 
 ### **Aspectos a tomar en cuenta:**
 1. Antes de generar el archivo .zip para subirlo al MeanCase FulklStack es necesario que el nombre de la carpeta tenga un nombre en minúsculas y no se manejen espacios en el nombre Ejm: admin-blue
 
-1. Es necesario que las referencias a las diferentes carpetas creadas para estilos propios del templete sean cambiadas porque porque al tener una carpeta contendora va a buscar con esa carpeta la ruta y no la tenemos ya que estábamos trabajando dentro del directorio raíz. Ejm:
+2. Es necesario que las referencias a las diferentes carpetas creadas para estilos propios del templete sean cambiadas porque porque al tener una carpeta contendora va a buscar con esa carpeta la ruta y no la tenemos ya que estábamos trabajando dentro del directorio raíz. Ejm:
 
 Antes: `<link rel="stylesheet" href="css/styles.css">`
 
