@@ -13,4 +13,4 @@ Se puede elaborar el template y después realizar una copia del mismo para poder
 
 Empecemos por definir la estructura organizacional a nivel de carpetas claro que esto varía de acuerdo al template que se esté desarrollando o modificando pero la estructura básica debería ser la siguiente:
 
-
+![estructura-carpetas](https://cloud.githubusercontent.com/assets/15847327/11645608/e9e8f0a8-9d23-11e5-9c3c-99b5fd893c5d.png)
